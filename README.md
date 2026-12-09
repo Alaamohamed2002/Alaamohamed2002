@@ -8,8 +8,6 @@ Assiut, Egypt · [alaamohamed19072002@gmail.com](mailto:alaamohamed19072002@gmai
 
 Computer Science graduate, Assiut University (2021–2025). I build responsive interfaces in HTML, CSS and JavaScript, and the Django behind them: the parts that store the data, handle the accounts and make the thing actually work.
 
-I'm looking for frontend or junior full-stack work, remote.
-
 ## Selected work
 
 **MediScan** — Healthcare web app. Prescription uploads, medicine extraction, medication plans and reminders, plus an AI assistant.
