@@ -1,204 +1,48 @@
- <div align="center">
-
 # A'laa Mohamed
 
-**Frontend Developer | Junior Backend Developer (Django)**
+**Frontend Developer · Junior Backend Developer (Django)**
 
-Building responsive, interactive, and user-focused web applications.
+Assiut, Egypt · [alaamohamed19072002@gmail.com](mailto:alaamohamed19072002@gmail.com) · [Portfolio](https://alaamohamed2002.github.io/portfolio-site/) · [LinkedIn](https://www.linkedin.com/in/alaa-mohamed-8326a72a6/)
 
-[Portfolio](https://alaamohamed2002.github.io/portfolio-site/) • [LinkedIn](https://www.linkedin.com/in/alaa-mohamed-8326a72a6/) • [GitHub](https://github.com/Alaamohamed2002)
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:0891B2&height=120&section=header" width="100%" alt="Profile banner"/>
+Computer Science graduate, Assiut University (2021–2025). I build responsive interfaces in HTML, CSS and JavaScript, and the Django behind them: the parts that store the data, handle the accounts and make the thing actually work.
 
-</div>
+I'm looking for frontend or junior full-stack work, remote.
 
-<table>
-<tr>
-<td width="32%" valign="top">
+## Selected work
 
-## 👩‍💻 A'laa Mohamed
+**MediScan** — Healthcare web app. Prescription uploads, medicine extraction, medication plans and reminders, plus an AI assistant.
+`Django` `Python` `JavaScript` `Gemini API` · [Code](https://github.com/Alaamohamed2002/MediScan)
 
-**Frontend Developer**
+**Brain Scan Hub** — Graduation project, built with a team. I wrote the backend: authentication, role-based access, patient management, MRI uploads and reporting.
+`Django` `Python` `Django REST Framework` · [Code](https://github.com/deiaamohamed/Brain-Scan-Hub)
 
-Junior Backend Developer — Django
+**Kemet-Constructing** — Paid freelance build for a construction company, delivered in two to three weeks.
+`HTML` `CSS` `JavaScript` `PHP` · [Code](https://github.com/Alaamohamed2002/Kemet-Constructing)
 
-Building responsive, interactive, and user-focused web applications.
+**TaskFlow** — Task manager with priorities, due dates, filters and statistics, saved in the browser.
+`HTML` `CSS` `JavaScript` · [Code](https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/workflow_Task) · [Demo](https://alaamohamed2002.github.io/Frontend-Projects/workflow_Task/)
 
-### Connect
+**Alaa-DASH** — Admin dashboard: sidebar navigation, statistic blocks, tables and reusable layout sections.
+`HTML` `CSS` `JavaScript` · [Code](https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/Alaa-DASH) · [Demo](https://alaamohamed2002.github.io/Frontend-Projects/Alaa-DASH/)
 
-- 🌐 [Portfolio](https://alaamohamed2002.github.io/portfolio-site/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/alaa-mohamed-8326a72a6/)
-- 🐙 [GitHub](https://github.com/Alaamohamed2002)
-- ✉️ [Email](mailto:alaamohamed19072002@gmail.com)
+Also in [Frontend-Projects](https://github.com/Alaamohamed2002/Frontend-Projects): **BlueTech**, a business landing page ([demo](https://alaamohamed2002.github.io/Frontend-Projects/BlueTech/)), and **AlAhly**, a football club site with CSS animation ([demo](https://alaamohamed2002.github.io/Frontend-Projects/AlahlyWebsiteTest/)).
 
-### Education
-
-**B.A. Computer Science**
-
-Assiut University
-
-Assiut, Egypt
-
-</td>
-<td width="68%" valign="top">
-
-## `</>` About Me
-
-```python
-class AlaaMohamed:
-    role = "Frontend Developer"
-    backend = ["Python", "Django", "Django REST Framework"]
-    frontend = ["HTML5", "CSS3", "JavaScript", "Bootstrap"]
-    database = ["SQLite"]
-    tools = ["Git", "GitHub", "VS Code"]
-
-    interests = [
-        "Web Development",
-        "Backend Development",
-        "Building Practical Applications",
-    ]
-
-    def goal(self):
-        return "Build useful products and keep improving."
-```
-
-### ⚡ Tech Stack
+## Stack
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" alt="HTML CSS JavaScript Bootstrap"/>
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-0b1220?style=flat-square&logo=html5&logoColor=6ee7b7" height="26"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-0b1220?style=flat-square&logo=css&logoColor=6ee7b7" height="26"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0b1220?style=flat-square&logo=javascript&logoColor=6ee7b7" height="26"> <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-0b1220?style=flat-square&logo=bootstrap&logoColor=6ee7b7" height="26">
 
-**Backend & Database**
+**Backend**
 
-<img src="https://skillicons.dev/icons?i=python,django,sqlite" alt="Python Django SQLite"/>
+<img alt="Python" src="https://img.shields.io/badge/Python-0b1220?style=flat-square&logo=python&logoColor=6ee7b7" height="26"> <img alt="Django" src="https://img.shields.io/badge/Django-0b1220?style=flat-square&logo=django&logoColor=6ee7b7" height="26"> <img alt="Django REST Framework" src="https://img.shields.io/badge/Django%20REST%20Framework-0b1220?style=flat-square&logo=django&logoColor=6ee7b7" height="26"> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-0b1220?style=flat-square&logo=sqlite&logoColor=6ee7b7" height="26">
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git GitHub VS Code"/>
+<img alt="Git" src="https://img.shields.io/badge/Git-0b1220?style=flat-square&logo=git&logoColor=6ee7b7" height="26"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-0b1220?style=flat-square&logo=github&logoColor=6ee7b7" height="26"> <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-0b1220?style=flat-square&logo=visualstudiocode&logoColor=6ee7b7" height="26">
 
-</td>
-</tr>
-</table>
+## Education
 
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 Brain Scan Hub
-
-**Medical MRI Analysis Platform**
-
-Developed the backend for a medical MRI analysis platform using Django. Implemented authentication, role-based access, patient management, MRI uploads, analysis workflows, and report-related functionality.
-
-**Technologies:** Python · Django · Django REST Framework · Machine Learning
-
-[View Repository →](https://github.com/Alaamohamed2002/MRI_Analysis_System)
-
-</td>
-<td width="50%" valign="top">
-
-### 💊 MediScan
-
-**Healthcare Web Application**
-
-A healthcare web application featuring prescription uploads, medicine extraction, medication plans, schedules, notifications, and an AI assistant.
-
-**Technologies:** HTML · CSS · JavaScript · Python · Django · SQLite
-
-[View Repository →](https://github.com/Alaamohamed2002/MediScan)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ✅ TaskFlow
-
-**Task Management Application**
-
-An interactive task-management application with task creation, priorities, due dates, filtering, statistics, and persistent browser storage.
-
-**Technologies:** HTML · CSS · JavaScript · Local Storage
-
-[View Repository →](https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/workflow_Task)
-
-[Live Demo →](https://alaamohamed2002.github.io/Frontend-Projects/workflow_Task/)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔵 BlueTech
-
-**Business Landing Page**
-
-A responsive business website featuring service sections, pricing components, and a clean, professional interface.
-
-**Technologies:** HTML · CSS · JavaScript · Bootstrap
-
-[View Repository →](https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/BlueTech)
-
-[Live Demo →](https://alaamohamed2002.github.io/Frontend-Projects/BlueTech/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔴 AlAhly Website
-
-**Sports Website**
-
-A responsive football club website with structured sections, visual content, interactive galleries, and CSS animations.
-
-**Technologies:** HTML · CSS · JavaScript
-
-[View Repository →](https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/AlahlyWebsiteTest)
-
-[Live Demo →](https://alaamohamed2002.github.io/Frontend-Projects/AlahlyWebsiteTest/)
-
-</td>
-<td width="50%" valign="top">
-
-### 📊 Alaa-DASH
-
-**Dashboard UI**
-
-A dashboard interface focused on navigation, statistics, data presentation, and reusable interface sections.
-
-**Technologies:** HTML · CSS · JavaScript
-
-[View Repository →](https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/Alaa-DASH)
-
-</td>
-</tr>
-</table>
-
----
-
-## 🎯 Current Focus
-
-- Improving Django backend development.
-- Building REST APIs with Django REST Framework.
-- Developing full-stack web applications.
-- Improving responsive design and user experience.
-- Writing clean, maintainable code.
-
-## 🤝 Soft Skills
-
-`Problem Solving` · `Adaptability` · `Teamwork` · `Communication`
-
-`Time Management` · `Fast Learning` · `Attention to Detail`
-
----
-
-<div align="center">
-
-### `Code • Learn • Build • Grow`
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,100:020617&height=100&section=footer" width="100%" alt="Footer"/>
-
-</div>
+**BSc Computer Science** — Assiut University, 2021–2025
