@@ -33,7 +33,7 @@ Computer Science graduate, Assiut University (2021–2025). I build responsive i
 ### Bayyin
 *Egyptian marketplace, React front end and Django REST API* · Final prices with shipping included, a cart across stores, cash on delivery and step-by-step order tracking, plus a seller dashboard.
 
-`React` `TypeScript` `Django REST` · [Demo](https://lolo86.pythonanywhere.com/)
+`React` `TypeScript` `Django REST` · [Code](https://github.com/Alaamohamed2002/bayyin-app) · [Demo](https://lolo86.pythonanywhere.com/)
 
 <a href="https://alaamohamed2002.github.io/Frontend-Projects/MediScan/"><img src="assets/thumbs/mediscan.jpg" width="100%" alt="MediScan"></a>
 
