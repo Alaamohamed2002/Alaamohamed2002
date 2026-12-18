@@ -14,6 +14,27 @@ Computer Science graduate, Assiut University (2021–2025). I build responsive i
 
 ## Selected work
 
+<a href="https://hameshi.pythonanywhere.com/"><img src="assets/thumbs/hameshi.jpg" width="100%" alt="Hameshi"></a>
+
+### Hameshi
+*Notes app on margin paper, defined by me and built with AI under my direction* · Cream pages with dotted rules and a margin band to write in, ready templates, a progress block for a course or a budget, and notes saved per account.
+
+`Django` `Python` `SQLite` · [Code](https://github.com/Alaamohamed2002/hameshi-app) · [Demo](https://hameshi.pythonanywhere.com/)
+
+<a href="https://fmty.alwaysdata.net/"><img src="assets/thumbs/fmty.jpg" width="100%" alt="FMTY"></a>
+
+### FMTY
+*Eight-tool study and teaching app, defined by me and built with AI under my direction* · Lesson summaries from a photo or PDF, ready exams with an answer key, lesson chat, study plan, day plan and tasks, in one Arabic-first app.
+
+`Django` `Python` `SQLite` `Gemini API` · [Code](https://github.com/Alaamohamed2002/fmty-app) · [Demo](https://fmty.alwaysdata.net/)
+
+<a href="https://lolo86.pythonanywhere.com/"><img src="assets/thumbs/bayyin.jpg" width="100%" alt="Bayyin"></a>
+
+### Bayyin
+*Egyptian marketplace, React front end and Django REST API* · Final prices with shipping included, a cart across stores, cash on delivery and step-by-step order tracking, plus a seller dashboard.
+
+`React` `TypeScript` `Django REST` · [Demo](https://lolo86.pythonanywhere.com/)
+
 <a href="https://alaamohamed2002.github.io/Frontend-Projects/MediScan/"><img src="assets/thumbs/mediscan.jpg" width="100%" alt="MediScan"></a>
 
 ### MediScan
@@ -55,7 +76,7 @@ Also in [Frontend-Projects](https://github.com/Alaamohamed2002/Frontend-Projects
 
 **Frontend**
 
-<img alt="HTML5" src="https://img.shields.io/badge/HTML5-30363d?style=flat-square&logo=html5&logoColor=6ee7b7" height="26"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-30363d?style=flat-square&logo=css&logoColor=6ee7b7" height="26"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-30363d?style=flat-square&logo=javascript&logoColor=6ee7b7" height="26"> <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-30363d?style=flat-square&logo=bootstrap&logoColor=6ee7b7" height="26">
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-30363d?style=flat-square&logo=html5&logoColor=6ee7b7" height="26"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-30363d?style=flat-square&logo=css&logoColor=6ee7b7" height="26"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-30363d?style=flat-square&logo=javascript&logoColor=6ee7b7" height="26"> <img alt="React" src="https://img.shields.io/badge/React-30363d?style=flat-square&logo=react&logoColor=6ee7b7" height="26"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-30363d?style=flat-square&logo=typescript&logoColor=6ee7b7" height="26"> <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-30363d?style=flat-square&logo=bootstrap&logoColor=6ee7b7" height="26">
 
 **Backend**
 
