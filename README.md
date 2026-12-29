@@ -20,20 +20,11 @@ Assiut, Egypt · [Email](mailto:alaamohamed19072002@gmail.com)
 
 ## ✿ Selected Work
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://hameshi.pythonanywhere.com/"><img src="assets/card-hameshi.png" width="100%" alt="Hameshi — a modern notes app with code blocks, drawing and smart features"></a></td>
-<td width="50%" valign="top"><a href="https://fmty.alwaysdata.net/"><img src="assets/card-fmty.png" width="100%" alt="FMTY — a complete platform for learning, summarizing lessons and creating exams"></a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://lolo86.pythonanywhere.com/"><img src="assets/card-bayyin.png" width="100%" alt="Bayyin — an Egyptian marketplace with shipping-inclusive prices and a seller dashboard"></a></td>
-<td width="50%" valign="top"><a href="https://github.com/deiaamohamed/Brain-Scan-Hub"><img src="assets/card-mri.png" width="100%" alt="MRI_Analysis_System — the Django backend behind a brain MRI analysis tool"></a></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://alaamohamed2002.github.io/portfolio-site/assets/mediscan-demo-clean.mp4"><img src="assets/card-mediscan.png" width="100%" alt="MediScan — a prescription reader that turns handwriting into a medication plan"></a></td>
-<td width="50%" valign="top"><a href="https://github.com/Alaamohamed2002/Kemet-Constructing"><img src="assets/card-kemet.png" width="100%" alt="Kemet-Constructing — a freelance landing page for a construction company"></a></td>
-</tr>
-</table>
+<div align="center">
+
+<a href="https://hameshi.pythonanywhere.com/"><img src="assets/card-hameshi.png" width="400" alt="Hameshi — a modern notes app with code blocks, drawing and smart features"></a> <a href="https://fmty.alwaysdata.net/"><img src="assets/card-fmty.png" width="400" alt="FMTY — a complete platform for learning, summarizing lessons and creating exams"></a> <a href="https://lolo86.pythonanywhere.com/"><img src="assets/card-bayyin.png" width="400" alt="Bayyin — an Egyptian marketplace with shipping-inclusive prices and a seller dashboard"></a> <a href="https://github.com/deiaamohamed/Brain-Scan-Hub"><img src="assets/card-mri.png" width="400" alt="MRI_Analysis_System — the Django backend behind a brain MRI analysis tool"></a> <a href="https://alaamohamed2002.github.io/portfolio-site/assets/mediscan-demo-clean.mp4"><img src="assets/card-mediscan.png" width="400" alt="MediScan — a prescription reader that turns handwriting into a medication plan"></a> <a href="https://github.com/Alaamohamed2002/Kemet-Constructing"><img src="assets/card-kemet.png" width="400" alt="Kemet-Constructing — a freelance landing page for a construction company"></a>
+
+</div>
 
 <div align="center">
 
@@ -55,25 +46,15 @@ I enjoy turning ideas into useful, thoughtful digital experiences.
 
 **Frontend**
 
-<img alt="HTML5" src="https://img.shields.io/badge/HTML5-F4E4E8?style=flat-square&logo=html5&logoColor=895B6A" height="27">
-<img alt="CSS3" src="https://img.shields.io/badge/CSS3-F4E4E8?style=flat-square&logo=css3&logoColor=895B6A" height="27">
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F4E4E8?style=flat-square&logo=javascript&logoColor=895B6A" height="27">
-<img alt="React" src="https://img.shields.io/badge/React-F4E4E8?style=flat-square&logo=react&logoColor=895B6A" height="27">
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-F4E4E8?style=flat-square&logo=typescript&logoColor=895B6A" height="27">
-<img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-F4E4E8?style=flat-square&logo=bootstrap&logoColor=895B6A" height="27">
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-F4E4E8?style=flat-square&logo=html5&logoColor=895B6A" height="27"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-F4E4E8?style=flat-square&logo=css3&logoColor=895B6A" height="27"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F4E4E8?style=flat-square&logo=javascript&logoColor=895B6A" height="27"> <img alt="React" src="https://img.shields.io/badge/React-F4E4E8?style=flat-square&logo=react&logoColor=895B6A" height="27"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-F4E4E8?style=flat-square&logo=typescript&logoColor=895B6A" height="27"> <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-F4E4E8?style=flat-square&logo=bootstrap&logoColor=895B6A" height="27">
 
 **Backend**
 
-<img alt="Python" src="https://img.shields.io/badge/Python-F7EBDD?style=flat-square&logo=python&logoColor=895B6A" height="27">
-<img alt="Django" src="https://img.shields.io/badge/Django-F7EBDD?style=flat-square&logo=django&logoColor=895B6A" height="27">
-<img alt="Django REST Framework" src="https://img.shields.io/badge/Django%20REST%20Framework-F7EBDD?style=flat-square&logo=django&logoColor=895B6A" height="27">
-<img alt="SQLite" src="https://img.shields.io/badge/SQLite-F7EBDD?style=flat-square&logo=sqlite&logoColor=895B6A" height="27">
+<img alt="Python" src="https://img.shields.io/badge/Python-F7EBDD?style=flat-square&logo=python&logoColor=895B6A" height="27"> <img alt="Django" src="https://img.shields.io/badge/Django-F7EBDD?style=flat-square&logo=django&logoColor=895B6A" height="27"> <img alt="Django REST Framework" src="https://img.shields.io/badge/Django%20REST%20Framework-F7EBDD?style=flat-square&logo=django&logoColor=895B6A" height="27"> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-F7EBDD?style=flat-square&logo=sqlite&logoColor=895B6A" height="27">
 
 **Tools**
 
-<img alt="Git" src="https://img.shields.io/badge/Git-F1EAF5?style=flat-square&logo=git&logoColor=895B6A" height="27">
-<img alt="GitHub" src="https://img.shields.io/badge/GitHub-F1EAF5?style=flat-square&logo=github&logoColor=895B6A" height="27">
-<img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-F1EAF5?style=flat-square&logo=visualstudiocode&logoColor=895B6A" height="27">
+<img alt="Git" src="https://img.shields.io/badge/Git-F1EAF5?style=flat-square&logo=git&logoColor=895B6A" height="27"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-F1EAF5?style=flat-square&logo=github&logoColor=895B6A" height="27"> <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-F1EAF5?style=flat-square&logo=visualstudiocode&logoColor=895B6A" height="27">
 
 ---
 
