@@ -35,12 +35,12 @@ Computer Science graduate, Assiut University (2021–2025). I build responsive i
 
 `React` `TypeScript` `Django REST` · [Code](https://github.com/Alaamohamed2002/bayyin-app) · [Demo](https://lolo86.pythonanywhere.com/)
 
-<a href="https://alaamohamed2002.github.io/Frontend-Projects/MediScan/"><img src="assets/thumbs/mediscan.jpg" width="100%" alt="MediScan"></a>
+<a href="https://alaamohamed2002.github.io/portfolio-site/assets/mediscan-demo-clean.mp4"><img src="assets/thumbs/mediscan.jpg" width="100%" alt="MediScan"></a>
 
 ### MediScan
 *Full stack, Django + JavaScript* · Healthcare web app: prescription uploads, medicine extraction, medication plans and reminders, plus an AI assistant.
 
-`Django` `Python` `JavaScript` `Gemini API` · [Code](https://github.com/Alaamohamed2002/MediScan) · [Demo](https://alaamohamed2002.github.io/Frontend-Projects/MediScan/)
+`Django` `Python` `JavaScript` `Gemini API` · [Code](https://github.com/Alaamohamed2002/MediScan) · [Demo](https://alaamohamed2002.github.io/portfolio-site/assets/mediscan-demo-clean.mp4)
 
 <a href="https://github.com/deiaamohamed/Brain-Scan-Hub"><img src="assets/thumbs/brain-scan.jpg" width="100%" alt="Brain Scan Hub"></a>
 
