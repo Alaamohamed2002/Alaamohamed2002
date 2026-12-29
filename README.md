@@ -1,3 +1,5 @@
+<img src="assets/banner.jpg" alt="Alaa at her desk at sunset" width="100%">
+
 <img src="assets/hero.svg" alt="Alaa Mohamed" width="880">
 
 **Frontend Developer · Junior Backend Developer (Django)**
