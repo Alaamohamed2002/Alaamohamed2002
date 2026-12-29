@@ -1,50 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-label="Alaa Mohamed">
+
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#070910"/>
-      <stop offset="1" stop-color="#0b101c"/>
+      <stop offset="0%" stop-color="#fff8f2"/>
+      <stop offset="55%" stop-color="#f9e9eb"/>
+      <stop offset="100%" stop-color="#f1e8f5"/>
     </linearGradient>
-    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#5eead4" stop-opacity="0.40"/>
-      <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#5eead4" stop-opacity="0.85"/>
-      <stop offset="0.55" stop-color="#a78bfa" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#bd8296"/>
+      <stop offset="100%" stop-color="#987baf"/>
     </linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
-    </pattern>
-    <clipPath id="frame"><rect width="880" height="220" rx="16"/></clipPath>
   </defs>
-  <g clip-path="url(#frame)">
-    <rect width="880" height="220" fill="url(#bg)"/>
-    <rect width="880" height="220" fill="url(#grid)"/>
-    <circle cx="760" cy="6" r="250" fill="url(#glowA)"/>
-    <circle cx="60" cy="232" r="215" fill="url(#glowB)"/>
-    <rect x="0" y="0" width="880" height="2" fill="url(#edge)"/>
-    <g fill="none">
-      <circle cx="706" cy="110" r="100" stroke="#5eead4" stroke-opacity="0.14"/>
-      <circle cx="706" cy="110" r="68" stroke="#5eead4" stroke-opacity="0.24"/>
-      <circle cx="706" cy="110" r="36" stroke="#5eead4" stroke-opacity="0.38"/>
-      <circle cx="706" cy="110" r="8" fill="#5eead4" fill-opacity="0.7" stroke="none"/>
-      <circle cx="706" cy="110" r="132" stroke="#a78bfa" stroke-opacity="0.07"/>
-    </g>
-    <rect x="680" y="84" width="52" height="52" rx="10" transform="rotate(45 706 110)" fill="none" stroke="#a78bfa" stroke-opacity="0.60"/>
-    <g fill="#ffffff" fill-opacity="0.34">
-      <circle cx="706" cy="10" r="3"/>
-      <circle cx="806" cy="110" r="2.5"/>
-      <circle cx="706" cy="210" r="2.5"/>
-      <circle cx="606" cy="110" r="3"/>
-    </g>
-    <text x="56" y="112" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="-1.2" fill="#f2f6ff">Alaa</text>
-    <text x="200" y="112" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="54" fill="#f2f6ff">Mohamed</text>
-    <rect x="58" y="136" width="60" height="3" rx="1.5" fill="#5eead4"/>
+
+  <rect width="880" height="220" rx="22" fill="url(#bg)"/>
+
+  <circle cx="760" cy="35" r="95" fill="#e9cbd6" opacity=".28"/>
+  <circle cx="110" cy="205" r="100" fill="#f2d9c8" opacity=".35"/>
+  <circle cx="690" cy="210" r="65" fill="#d9c9e7" opacity=".25"/>
+
+  <g fill="#bd8296" opacity=".55">
+    <circle cx="70" cy="50" r="3"/>
+    <circle cx="120" cy="85" r="2"/>
+    <circle cx="810" cy="145" r="3"/>
+    <circle cx="735" cy="65" r="2"/>
+    <circle cx="570" cy="35" r="2"/>
   </g>
-  <rect x="0.5" y="0.5" width="879" height="219" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+
+  <g stroke="#c28ba0" stroke-width="1.5" fill="none" opacity=".8">
+    <path d="M745 45 Q765 15 790 35 Q810 50 785 65"/>
+    <path d="M765 40 Q755 20 745 30"/>
+    <path d="M780 52 Q795 65 808 52"/>
+    <path d="M95 155 Q115 125 135 150 Q150 170 125 180"/>
+    <path d="M115 150 Q105 135 95 140"/>
+  </g>
+
+  <g fill="#d9a9b9" opacity=".8">
+    <path d="M745 43 C735 28 722 35 728 47 C735 56 745 43 745 43Z"/>
+    <path d="M745 43 C760 29 772 39 760 50 C752 56 745 43 745 43Z"/>
+    <path d="M745 43 C741 60 754 66 758 53 C758 46 745 43 745 43Z"/>
+    <circle cx="746" cy="46" r="3" fill="#b77c91"/>
+    <path d="M110 157 C98 144 87 153 96 164 C103 170 110 157 110 157Z"/>
+    <path d="M110 157 C124 143 136 154 124 166 C117 172 110 157 110 157Z"/>
+    <circle cx="111" cy="159" r="3" fill="#b77c91"/>
+  </g>
+
+  <g fill="#b17f94" font-family="Georgia, serif">
+    <text x="440" y="85" text-anchor="middle" font-size="15" letter-spacing="5">HELLO, I'M</text>
+    <text x="440" y="139" text-anchor="middle" font-size="43" font-weight="bold" fill="#704e60">Alaa Mohamed</text>
+  </g>
+
+  <rect x="330" y="158" width="220" height="2" rx="1" fill="url(#accent)"/>
+
+  <text x="440" y="188" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="13"
+        letter-spacing="2" fill="#987b8c">
+    CREATIVITY  ·  CODE  ·  CURIOSITY
+  </text>
+
+  <g fill="#bd8296" font-size="18">
+    <text x="210" y="75">✦</text>
+    <text x="650" y="175">✧</text>
+    <text x="310" y="190">✧</text>
+    <text x="570" y="65">✦</text>
+  </g>
 </svg>
