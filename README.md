@@ -9,10 +9,6 @@
 
 ### Frontend Developer · Junior Backend Developer
 
-Assiut, Egypt · [Email](mailto:alaamohamed19072002@gmail.com)
-
-*✿ Building things with curiosity, creativity, and code. ✿*
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/tagline-dark.png">
   <img src="assets/tagline.png" alt="Dream, Code, Create" width="480">
@@ -49,7 +45,7 @@ I build responsive interfaces with HTML, CSS and JavaScript, and the Django and 
 
 <div align="center">
 
-<a href="https://alaamohamed2002.github.io/portfolio-site/"><img src="https://img.shields.io/badge/Portfolio-F4E4E8?style=for-the-badge&logoColor=895B6A" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/alaa-mohamed-8326a72a6/"><img src="https://img.shields.io/badge/LinkedIn-F4E4E8?style=for-the-badge&logo=linkedin&logoColor=895B6A" alt="LinkedIn"></a> <a href="https://github.com/Alaamohamed2002"><img src="https://img.shields.io/badge/GitHub-F4E4E8?style=for-the-badge&logo=github&logoColor=895B6A" alt="GitHub"></a> <a href="https://alaamohamed2002.github.io/portfolio-site/assets/Alaa_Mohamed_CV.pdf"><img src="https://img.shields.io/badge/CV-F7EBDD?style=for-the-badge&logoColor=895B6A" alt="CV"></a>
+<a href="https://alaamohamed2002.github.io/portfolio-site/"><img src="https://img.shields.io/badge/Portfolio-F4E4E8?style=for-the-badge&logoColor=895B6A" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/alaa-mohamed-8326a72a6/"><img src="https://img.shields.io/badge/LinkedIn-F4E4E8?style=for-the-badge&logo=linkedin&logoColor=895B6A" alt="LinkedIn"></a> <a href="https://github.com/Alaamohamed2002"><img src="https://img.shields.io/badge/GitHub-F4E4E8?style=for-the-badge&logo=github&logoColor=895B6A" alt="GitHub"></a> <a href="https://alaamohamed2002.github.io/portfolio-site/assets/Alaa_Mohamed_CV.pdf"><img src="https://img.shields.io/badge/CV-F7EBDD?style=for-the-badge&logoColor=895B6A" alt="CV"></a> <a href="mailto:alaamohamed19072002@gmail.com"><img src="https://img.shields.io/badge/Email-F4E4E8?style=for-the-badge&logo=gmail&logoColor=895B6A" alt="Email"></a>
 
 *Thanks for stopping by ♡*
 
