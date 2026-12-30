@@ -21,47 +21,71 @@
   <img src="assets/head-work.png" alt="Selected Work" width="270">
 </picture>
 
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-hameshi-dark.png">
   <img src="assets/card-hameshi.png" width="560" alt="Hameshi — a modern notes app with code blocks, drawing and smart features">
 </picture>
-<br>
+
 <sub><a href="https://github.com/Alaamohamed2002/hameshi-app">Code</a> &nbsp;&middot;&nbsp; <a href="https://hameshi.pythonanywhere.com/">Demo</a></sub>
+
+</div>
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-fmty-dark.png">
   <img src="assets/card-fmty.png" width="560" alt="FMTY — a complete platform for learning, summarizing lessons and creating exams">
 </picture>
-<br>
+
 <sub><a href="https://github.com/Alaamohamed2002/fmty-app">Code</a> &nbsp;&middot;&nbsp; <a href="https://fmty.alwaysdata.net/">Demo</a></sub>
+
+</div>
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-bayyin-dark.png">
   <img src="assets/card-bayyin.png" width="560" alt="Bayyin — an Egyptian marketplace with shipping-inclusive prices and a seller dashboard">
 </picture>
-<br>
+
 <sub><a href="https://github.com/Alaamohamed2002/bayyin-app">Code</a> &nbsp;&middot;&nbsp; <a href="https://lolo86.pythonanywhere.com/">Demo</a></sub>
+
+</div>
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-mri-dark.png">
   <img src="assets/card-mri.png" width="560" alt="MRI_Analysis_System — the Django backend behind a brain MRI analysis tool">
 </picture>
-<br>
+
 <sub><a href="https://github.com/Alaamohamed2002/MRI_Analysis_System">Code</a></sub>
+
+</div>
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-mediscan-dark.png">
   <img src="assets/card-mediscan.png" width="560" alt="MediScan — a prescription reader that turns handwriting into a medication plan">
 </picture>
-<br>
+
 <sub><a href="https://github.com/Alaamohamed2002/MediScan">Code</a></sub>
+
+</div>
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-kemet-dark.png">
   <img src="assets/card-kemet.png" width="560" alt="Kemet-Constructing — a freelance landing page for a construction company">
 </picture>
-<br>
+
 <sub><a href="https://github.com/Alaamohamed2002/Kemet-Constructing">Code</a></sub>
+
+</div>
 
 </div>
 
