@@ -23,8 +23,10 @@
 
 <div align="center">
 
-<a href="https://github.com/Alaamohamed2002/hameshi-app"><img src="assets/card-hameshi.png#gh-light-mode-only" width="560" alt="Hameshi — a modern notes app with code blocks, drawing and smart features"></a>
-<a href="https://github.com/Alaamohamed2002/hameshi-app"><img src="assets/card-hameshi-dark.png#gh-dark-mode-only" width="560" alt="Hameshi — a modern notes app with code blocks, drawing and smart features"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-hameshi-dark.png">
+  <img src="assets/card-hameshi.png" width="560" alt="Hameshi — a modern notes app with code blocks, drawing and smart features">
+</picture>
 
 <sub><a href="https://github.com/Alaamohamed2002/hameshi-app">Code</a> &nbsp;&middot;&nbsp; <a href="https://hameshi.pythonanywhere.com/">Demo</a></sub>
 
@@ -32,8 +34,10 @@
 
 <div align="center">
 
-<a href="https://github.com/Alaamohamed2002/fmty-app"><img src="assets/card-fmty.png#gh-light-mode-only" width="560" alt="FMTY — a complete platform for learning, summarizing lessons and creating exams"></a>
-<a href="https://github.com/Alaamohamed2002/fmty-app"><img src="assets/card-fmty-dark.png#gh-dark-mode-only" width="560" alt="FMTY — a complete platform for learning, summarizing lessons and creating exams"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-fmty-dark.png">
+  <img src="assets/card-fmty.png" width="560" alt="FMTY — a complete platform for learning, summarizing lessons and creating exams">
+</picture>
 
 <sub><a href="https://github.com/Alaamohamed2002/fmty-app">Code</a> &nbsp;&middot;&nbsp; <a href="https://fmty.alwaysdata.net/">Demo</a></sub>
 
@@ -41,8 +45,10 @@
 
 <div align="center">
 
-<a href="https://github.com/Alaamohamed2002/bayyin-app"><img src="assets/card-bayyin.png#gh-light-mode-only" width="560" alt="Bayyin — an Egyptian marketplace with shipping-inclusive prices and a seller dashboard"></a>
-<a href="https://github.com/Alaamohamed2002/bayyin-app"><img src="assets/card-bayyin-dark.png#gh-dark-mode-only" width="560" alt="Bayyin — an Egyptian marketplace with shipping-inclusive prices and a seller dashboard"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-bayyin-dark.png">
+  <img src="assets/card-bayyin.png" width="560" alt="Bayyin — an Egyptian marketplace with shipping-inclusive prices and a seller dashboard">
+</picture>
 
 <sub><a href="https://github.com/Alaamohamed2002/bayyin-app">Code</a> &nbsp;&middot;&nbsp; <a href="https://lolo86.pythonanywhere.com/">Demo</a></sub>
 
@@ -50,8 +56,10 @@
 
 <div align="center">
 
-<a href="https://github.com/Alaamohamed2002/MRI_Analysis_System"><img src="assets/card-mri.png#gh-light-mode-only" width="560" alt="MRI_Analysis_System — the Django backend behind a brain MRI analysis tool"></a>
-<a href="https://github.com/Alaamohamed2002/MRI_Analysis_System"><img src="assets/card-mri-dark.png#gh-dark-mode-only" width="560" alt="MRI_Analysis_System — the Django backend behind a brain MRI analysis tool"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-mri-dark.png">
+  <img src="assets/card-mri.png" width="560" alt="MRI_Analysis_System — the Django backend behind a brain MRI analysis tool">
+</picture>
 
 <sub><a href="https://github.com/Alaamohamed2002/MRI_Analysis_System">Code</a></sub>
 
@@ -59,8 +67,10 @@
 
 <div align="center">
 
-<a href="https://github.com/Alaamohamed2002/MediScan"><img src="assets/card-mediscan.png#gh-light-mode-only" width="560" alt="MediScan — a prescription reader that turns handwriting into a medication plan"></a>
-<a href="https://github.com/Alaamohamed2002/MediScan"><img src="assets/card-mediscan-dark.png#gh-dark-mode-only" width="560" alt="MediScan — a prescription reader that turns handwriting into a medication plan"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-mediscan-dark.png">
+  <img src="assets/card-mediscan.png" width="560" alt="MediScan — a prescription reader that turns handwriting into a medication plan">
+</picture>
 
 <sub><a href="https://github.com/Alaamohamed2002/MediScan">Code</a></sub>
 
@@ -68,10 +78,14 @@
 
 <div align="center">
 
-<a href="https://github.com/Alaamohamed2002/Kemet-Constructing"><img src="assets/card-kemet.png#gh-light-mode-only" width="560" alt="Kemet-Constructing — a freelance landing page for a construction company"></a>
-<a href="https://github.com/Alaamohamed2002/Kemet-Constructing"><img src="assets/card-kemet-dark.png#gh-dark-mode-only" width="560" alt="Kemet-Constructing — a freelance landing page for a construction company"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-kemet-dark.png">
+  <img src="assets/card-kemet.png" width="560" alt="Kemet-Constructing — a freelance landing page for a construction company">
+</picture>
 
 <sub><a href="https://github.com/Alaamohamed2002/Kemet-Constructing">Code</a></sub>
+
+</div>
 
 </div>
 
