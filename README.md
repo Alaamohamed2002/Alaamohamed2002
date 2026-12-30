@@ -21,7 +21,7 @@
   <img src="assets/head-work.png" alt="Selected Work" width="270">
 </picture>
 
-<table align="center">
+<table align="center" width="820">
 <tr>
 <td width="400" align="center">
 
