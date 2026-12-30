@@ -37,7 +37,7 @@
 
 ## ♡ About Me
 
-**BSc Computer Science · Assiut University · 2021–2025**
+**BSc Computer Science · Assiut University · 2021–2025** · Assiut, Egypt
 
 I build responsive interfaces with HTML, CSS and JavaScript, and the Django and Python behind them.
 
