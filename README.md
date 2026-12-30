@@ -32,6 +32,10 @@
   <img src="assets/keepgoing.png" alt="Keep going" width="215">
 </picture>
 
+</div>
+
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/keep-line-dark.png">
   <img src="assets/keep-line.png" alt="A sleeping cat curled up between leafy branches" width="400">
