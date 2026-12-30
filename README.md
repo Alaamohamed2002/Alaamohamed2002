@@ -2,7 +2,10 @@
 
 <img src="assets/banner-wide.jpg" alt="Alaa at her desk at sunset" width="100%">
 
-<img src="assets/hero.svg" alt="Alaa Mohamed" width="880">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero.svg" alt="Alaa Mohamed" width="880">
+</picture>
 
 ### Frontend Developer · Junior Backend Developer
 
@@ -14,7 +17,10 @@ Assiut, Egypt · [Email](mailto:alaamohamed19072002@gmail.com)
 
 *✿ Building things with curiosity, creativity, and code. ✿*
 
-<img src="assets/tagline.png" alt="Dream, Code, Create" width="480">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tagline-dark.png">
+  <img src="assets/tagline.png" alt="Dream, Code, Create" width="480">
+</picture>
 
 </div>
 
@@ -22,13 +28,16 @@ Assiut, Egypt · [Email](mailto:alaamohamed19072002@gmail.com)
 
 <div align="center">
 
-<a href="https://hameshi.pythonanywhere.com/"><img src="assets/card-hameshi.png" width="400" alt="Hameshi — a modern notes app with code blocks, drawing and smart features"></a> <a href="https://fmty.alwaysdata.net/"><img src="assets/card-fmty.png" width="400" alt="FMTY — a complete platform for learning, summarizing lessons and creating exams"></a> <a href="https://lolo86.pythonanywhere.com/"><img src="assets/card-bayyin.png" width="400" alt="Bayyin — an Egyptian marketplace with shipping-inclusive prices and a seller dashboard"></a> <a href="https://github.com/deiaamohamed/Brain-Scan-Hub"><img src="assets/card-mri.png" width="400" alt="MRI_Analysis_System — the Django backend behind a brain MRI analysis tool"></a> <a href="https://alaamohamed2002.github.io/portfolio-site/assets/mediscan-demo-clean.mp4"><img src="assets/card-mediscan.png" width="400" alt="MediScan — a prescription reader that turns handwriting into a medication plan"></a> <a href="https://github.com/Alaamohamed2002/Kemet-Constructing"><img src="assets/card-kemet.png" width="400" alt="Kemet-Constructing — a freelance landing page for a construction company"></a>
+<a href="https://hameshi.pythonanywhere.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hameshi-dark.png"><img src="assets/card-hameshi.png" width="400" alt="Hameshi — a modern notes app with code blocks, drawing and smart features"></picture></a> <a href="https://fmty.alwaysdata.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-fmty-dark.png"><img src="assets/card-fmty.png" width="400" alt="FMTY — a complete platform for learning, summarizing lessons and creating exams"></picture></a> <a href="https://lolo86.pythonanywhere.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-bayyin-dark.png"><img src="assets/card-bayyin.png" width="400" alt="Bayyin — an Egyptian marketplace with shipping-inclusive prices and a seller dashboard"></picture></a> <a href="https://github.com/deiaamohamed/Brain-Scan-Hub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mri-dark.png"><img src="assets/card-mri.png" width="400" alt="MRI_Analysis_System — the Django backend behind a brain MRI analysis tool"></picture></a> <a href="https://alaamohamed2002.github.io/portfolio-site/assets/mediscan-demo-clean.mp4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mediscan-dark.png"><img src="assets/card-mediscan.png" width="400" alt="MediScan — a prescription reader that turns handwriting into a medication plan"></picture></a> <a href="https://github.com/Alaamohamed2002/Kemet-Constructing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kemet-dark.png"><img src="assets/card-kemet.png" width="400" alt="Kemet-Constructing — a freelance landing page for a construction company"></picture></a>
 
 </div>
 
 <div align="center">
 
-<img src="assets/keep.png" alt="Keep going" width="520">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/keep-dark.png">
+  <img src="assets/keep.png" alt="Keep going" width="520">
+</picture>
 
 </div>
 
