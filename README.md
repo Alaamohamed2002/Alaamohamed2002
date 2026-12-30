@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="assets/banner-wide.jpg" alt="Alaa at her desk at sunset" width="100%">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero.svg" alt="Alaa Mohamed" width="880">
+  <img src="assets/hero.svg" alt="Alaa Mohamed" width="100%">
 </picture>
 
 ### Frontend Developer · Junior Backend Developer
