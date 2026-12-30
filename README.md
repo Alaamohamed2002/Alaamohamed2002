@@ -23,7 +23,7 @@
 
 <table align="center">
 <tr>
-<td align="center">
+<td width="400" align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-hameshi-dark.png">
@@ -31,7 +31,7 @@
 </picture><br><sub><a href="https://github.com/Alaamohamed2002/hameshi-app">Code</a> &nbsp;&middot;&nbsp; <a href="https://hameshi.pythonanywhere.com/">Demo</a></sub>
 
 </td>
-<td align="center">
+<td width="400" align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-fmty-dark.png">
@@ -41,7 +41,7 @@
 </td>
 </tr>
 <tr>
-<td align="center">
+<td width="400" align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-bayyin-dark.png">
@@ -49,7 +49,7 @@
 </picture><br><sub><a href="https://github.com/Alaamohamed2002/bayyin-app">Code</a> &nbsp;&middot;&nbsp; <a href="https://lolo86.pythonanywhere.com/">Demo</a></sub>
 
 </td>
-<td align="center">
+<td width="400" align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-mri-dark.png">
@@ -59,7 +59,7 @@
 </td>
 </tr>
 <tr>
-<td align="center">
+<td width="400" align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-mediscan-dark.png">
@@ -67,7 +67,7 @@
 </picture><br><sub><a href="https://github.com/Alaamohamed2002/MediScan">Code</a></sub>
 
 </td>
-<td align="center">
+<td width="400" align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-kemet-dark.png">
