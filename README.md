@@ -39,17 +39,12 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/head-about-dark.png">
-  <img src="assets/head-about.png" alt="About Me" width="205">
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/about-narrow-dark.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-wide-dark.png">
+  <source media="(max-width: 600px)" srcset="assets/about-narrow-light.png">
+  <img src="assets/about-wide-light.png" alt="About me — I build warm, careful web interfaces, front to back: HTML, CSS and JavaScript in front, Django and Python behind. BSc Computer Science, Assiut University, 2021–2025, Assiut, Egypt." width="100%">
 </picture>
 
-</div>
-
-**BSc Computer Science · Assiut University · 2021–2025** · Assiut, Egypt
-
-I build responsive interfaces with HTML, CSS and JavaScript, and the Django and Python behind them.
-
-<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png">
