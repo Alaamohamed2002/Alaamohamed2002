@@ -17,10 +17,7 @@ Assiut, Egypt · [Email](mailto:alaamohamed19072002@gmail.com)
 
 *✿ Building things with curiosity, creativity, and code. ✿*
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tagline-dark.png">
-  <img src="assets/tagline.png" alt="Dream, Code, Create" width="480">
-</picture>
+<h3>𝒟𝓇ℯ𝒶𝓂 · 𝒞ℴ𝒹ℯ · 𝒞𝓇ℯ𝒶𝓉ℯ</h3>
 
 </div>
 
@@ -34,9 +31,11 @@ Assiut, Egypt · [Email](mailto:alaamohamed19072002@gmail.com)
 
 <div align="center">
 
+<h3>Keep going ♡</h3>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/keep-dark.png">
-  <img src="assets/keep.png" alt="Keep going" width="520">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/keep-line-dark.png">
+  <img src="assets/keep-line.png" alt="A sleeping cat curled up between leafy branches" width="400">
 </picture>
 
 </div>
@@ -64,17 +63,6 @@ I enjoy turning ideas into useful, thoughtful digital experiences.
 **Tools**
 
 <img alt="Git" src="https://img.shields.io/badge/Git-F1EAF5?style=flat-square&logo=git&logoColor=895B6A" height="27"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-F1EAF5?style=flat-square&logo=github&logoColor=895B6A" height="27"> <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-F1EAF5?style=flat-square&logo=visualstudiocode&logoColor=895B6A" height="27">
-
----
-
-### More projects
-
-Also in [Frontend-Projects](https://github.com/Alaamohamed2002/Frontend-Projects):
-
-- **TaskFlow** — A browser-based task manager with priorities, due dates, filters and statistics. [Code ↗](https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/workflow_Task) · [Demo ↗](https://alaamohamed2002.github.io/Frontend-Projects/workflow_Task/)
-- **Alaa-DASH** — An admin dashboard with sidebar navigation, statistics, tables and reusable layout sections. [Code ↗](https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/Alaa-DASH) · [Demo ↗](https://alaamohamed2002.github.io/Frontend-Projects/Alaa-DASH/)
-- **BlueTech** — A business landing page. [Live Demo ↗](https://alaamohamed2002.github.io/Frontend-Projects/BlueTech/)
-- **AlAhly** — A football club website with CSS animations. [Live Demo ↗](https://alaamohamed2002.github.io/Frontend-Projects/AlahlyWebsiteTest/)
 
 ---
 
