@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2E2633"/>
+      <stop offset="55%" stop-color="#2B2430"/>
+      <stop offset="100%" stop-color="#2A2331"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E7A4BE"/>
+      <stop offset="100%" stop-color="#C3A9DC"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="220" rx="22" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="879" height="219" rx="22" fill="none" stroke="#4A3E50"/>
+
+  <circle cx="760" cy="35" r="95" fill="#E9A6C0" opacity=".10"/>
+  <circle cx="110" cy="205" r="100" fill="#F0C3A8" opacity=".08"/>
+  <circle cx="690" cy="210" r="65" fill="#C9A9DF" opacity=".10"/>
+
+  <g fill="#E4B7C6" opacity=".55">
+    <circle cx="70" cy="50" r="3"/>
+    <circle cx="120" cy="85" r="2"/>
+    <circle cx="810" cy="145" r="3"/>
+    <circle cx="735" cy="65" r="2"/>
+    <circle cx="570" cy="35" r="2"/>
+  </g>
+
+  <g stroke="#D3A2B4" stroke-width="1.5" fill="none" opacity=".7">
+    <path d="M745 45 Q765 15 790 35 Q810 50 785 65"/>
+    <path d="M765 40 Q755 20 745 30"/>
+    <path d="M780 52 Q795 65 808 52"/>
+    <path d="M95 155 Q115 125 135 150 Q150 170 125 180"/>
+    <path d="M115 150 Q105 135 95 140"/>
+  </g>
+
+  <g fill="#E7B2C3" opacity=".85">
+    <path d="M745 43 C735 28 722 35 728 47 C735 56 745 43 745 43Z"/>
+    <path d="M745 43 C760 29 772 39 760 50 C752 56 745 43 745 43Z"/>
+    <path d="M745 43 C741 60 754 66 758 53 C758 46 745 43 745 43Z"/>
+    <circle cx="746" cy="46" r="3" fill="#D08FA6"/>
+    <path d="M110 157 C98 144 87 153 96 164 C103 170 110 157 110 157Z"/>
+    <path d="M110 157 C124 143 136 154 124 166 C117 172 110 157 110 157Z"/>
+    <circle cx="111" cy="159" r="3" fill="#D08FA6"/>
+  </g>
+
+  <g fill="#DFB2C1" font-family="Georgia, serif">
+    <text x="440" y="85" text-anchor="middle" font-size="15" letter-spacing="5">HELLO, I'M</text>
+    <text x="440" y="139" text-anchor="middle" font-size="43" font-weight="bold" fill="#F7D6E2">Alaa Mohamed</text>
+  </g>
+
+  <rect x="330" y="158" width="220" height="2" rx="1" fill="url(#accent)"/>
+
+  <text x="440" y="188" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="13"
+        letter-spacing="2" fill="#C9B3BE">
+    CREATIVITY  ·  CODE  ·  CURIOSITY
+  </text>
+
+  <g fill="#E4B7C6" font-size="18">
+    <text x="210" y="75">✦</text>
+    <text x="650" y="175">✧</text>
+    <text x="310" y="190">✧</text>
+    <text x="570" y="65">✦</text>
+  </g>
+</svg>
