@@ -27,7 +27,10 @@
 
 <div align="center">
 
-<h3>Keep going ♡</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/keepgoing-dark.png">
+  <img src="assets/keepgoing.png" alt="Keep going" width="215">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/keep-line-dark.png">
